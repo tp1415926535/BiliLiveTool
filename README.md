@@ -22,6 +22,7 @@
 * 明暗主题切换
 
 ### 下载（v2.0.5.0）
+* [网盘源地址](https://workdrive.zohopublic.com.cn/file/f0nwce556c68457f04a2c94700aadb465c895)
 * [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/f0nwce556c68457f04a2c94700aadb465c895?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
 
 ### 如何使用
