@@ -21,9 +21,9 @@
      * 直播间表情包尺寸转换
 * 明暗主题切换
 
-### 下载（v2.0.5.0）
-* [网盘源地址](https://workdrive.zohopublic.com.cn/file/f0nwce556c68457f04a2c94700aadb465c895)
-* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/f0nwce556c68457f04a2c94700aadb465c895?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
+### 下载（v2.0.6.0）
+* [网盘源地址](https://workdrive.zoho.com.cn/file/tfj1o356d8c0618564c93a8da2af169b22019)
+* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/tfj1o356d8c0618564c93a8da2af169b22019?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
 
 ### 如何使用
 1. 解压后启动`B站直播工具.exe`
@@ -54,6 +54,7 @@
 ![系统设置](https://github.com/tp1415926535/BiliLiveTool/blob/main/%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F.png)     
 
 ### 版本
+* 2025/11/01 v2.0.6.0 修复：进入、关注、分享房间消息接收处理兼容新的官方数据传输结构；调整：佩戴当前房间粉丝团的进场消息颜色加深
 * 2025/09/29 v2.0.5.0 调整大航海保存收益记录，价格按照实际价格而不是原价保存；修复粉丝牌因官方数据调整后样式出现异常，并额外兼容日志记录读取样式；修复登录时未知原因导致成功读到浏览器cookie却取出失败的问题；修复收益统计功能保存时错误累计到同一条数据；调整缓存图片存放位置，新的缓存图片分子文件夹；调整程序代码结构，升级框架到.Net9.0；优化功能模块交互时的性能
 * 2025/07/26 v2.0.4.0 新增直播画面的屏幕录制功能（实验性，部分直播源录制的视频可能无法正常播放）；新增打卡排行榜类型：冠数榜，显示累计获取第一名的次数排行
 * 2025/07/14 v2.0.3.0 新增语音播报的本地合成的音色选择，允许输入自定义的内容进行语音合成播放
