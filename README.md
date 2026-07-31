@@ -21,9 +21,9 @@
      * 直播间表情包尺寸转换
 * 明暗主题切换
 
-### 下载（v3.0.0.1）
-* [网盘源地址](https://workdrive.zoho.com.cn/file/dzw8sc243f2783c5c44a0a11823e8432613d8)
-* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/dzw8sc243f2783c5c44a0a11823e8432613d8?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
+### 下载（v3.0.0.2）
+* [网盘源地址](https://workdrive.zohopublic.com.cn/file/2u3bx16ffe1afb6e24f07ae88c67395ed93b6)
+* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/2u3bx16ffe1afb6e24f07ae88c67395ed93b6?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
 
 ### 如何使用
 1. 解压后启动`B站直播工具.exe`
@@ -54,6 +54,7 @@
 ![系统设置](https://github.com/tp1415926535/BiliLiveTool/blob/main/%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F.png)     
 
 ### 版本
+* 2026/07/31 v3.0.0.2 优化：弹幕悬浮窗记录上次打开的位置和尺寸；设备码调整算法减少变动情况
 * 2026/07/12 v3.0.0.1 新增：弹幕悬浮窗可以调整背景透明度或不显示背景   
 * 2026/06/21 v3.0.0.0 "新增：推出Pro高级版，并将部分新功能放归入Pro，关于页提供授权设备码和状态。原有旧功能不受影响",   
             "新增：礼物条功能，支持作为直播源页面、允许 DIY 样式、历史加载、方向/间距/对齐、自动滚动、大航海显示等。",   
