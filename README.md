@@ -21,9 +21,9 @@
      * 直播间表情包尺寸转换
 * 明暗主题切换
 
-### 下载（v3.0.2.0）
-* [网盘源地址](https://workdrive.zohopublic.com.cn/file/j0jki87824a01a0654674b1c3a6b2b1f70a56)
-* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/j0jki87824a01a0654674b1c3a6b2b1f70a56?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
+### 下载（v3.0.3.1）
+* [网盘源地址](https://workdrive.zoho.com.cn/file/uur0mfa5f59bba123489c954df70aeca71b6b)
+* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/uur0mfa5f59bba123489c954df70aeca71b6b?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
 
 ### 如何使用
 1. 解压后启动`B站直播工具.exe`
@@ -54,6 +54,8 @@
 ![系统设置](https://github.com/tp1415926535/BiliLiveTool/blob/main/%E6%88%AA%E5%9B%BE/%E7%B3%BB%E7%BB%9F.png)     
 
 ### 版本
+* 2026/11/29 v3.0.3.1 修复：礼物消息遗漏颜色字段的问题、识别直播姬窗口时可能出现的闪退问题、程序退出时资源释放冲突，完善录制子进程清理，减少退出异常和进程残留
+* 2026/11/07 v3.0.3.0 新增：弹幕猜词功能，支持分类出题、相关度排行和网页界面等；新增：连击礼物消息展示；优化：横向飘屏改用新的更平滑的渲染方式，不再莫名卡顿；修复：仅在网络断线自动重连，认证失败不会自动无限重连"
 * 2026/10/15 v3.0.2.0 新增：支持调用大模型自动或手动右键翻译其他语言的弹幕，补充快捷翻译小窗
 * 2026/09/20 v3.0.1.1 新增：非手动断开的直播间连接会自动重连；修复：礼物信息显示失效，兼容新版本礼物信息流数据格式
 * 2026/09/01 v3.0.1.0 新增：PK窗口补充翻倍加成等倒计时，优化处理条件；调整：录制视频从不稳定的VLC直录改为ffmpeg组件方式保存，无该组件的支持确认后自动下载依赖；调整：视频画面窗口全屏后，鼠标悬停在图标上不再定时自动隐藏图标；修复：官方直播姬升级到8.x之后窗口自动捕捉失败,兼容7.x和8.x特征检测
