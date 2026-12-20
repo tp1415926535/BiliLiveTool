@@ -22,8 +22,8 @@
 * 明暗主题切换
 
 ### 下载（v3.0.3.2）
-* [网盘源地址](https://workdrive.zoho.com.cn/file/0aken1ed70c8af7b443ef945fca644c17974e)
-* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/0aken1ed70c8af7b443ef945fca644c17974e?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22exportVersion%22%3Atrue%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
+* [网盘源地址](https://workdrive.zohopublic.com.cn/file/0akenbc2266d788e6403aac06f316394b4e5e)
+* [.rar](https://files.zohopublic.com.cn/public/workdrive-public/download/0akenbc2266d788e6403aac06f316394b4e5e?x-cli-msg=%7B%22isFileOwner%22%3Afalse%2C%22exportVersion%22%3Atrue%2C%22version%22%3A%221.0%22%2C%22isWDSupport%22%3Afalse%7D)
 
 ### 如何使用
 1. 解压后启动`B站直播工具.exe`
